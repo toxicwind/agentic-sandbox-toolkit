@@ -1,0 +1,25 @@
+# Auto-generated .gitignore with PAT protection
+.env
+.github_env
+*.pat
+*token*
+*secret*
+*password*
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.log
+*.parquet
+*.jsonl
+scans/
+env_snapshots/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.venv/
+venv/
